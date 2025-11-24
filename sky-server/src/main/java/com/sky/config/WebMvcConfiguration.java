@@ -25,7 +25,7 @@ public class WebMvcConfiguration extends WebMvcConfigurationSupport {
     @Autowired
     private JwtTokenAdminInterceptor jwtTokenAdminInterceptor;
 
-    /**
+    /**fg
      * 注册自定义拦截器
      *
      * @param registry
